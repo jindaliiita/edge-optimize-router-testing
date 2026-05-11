@@ -1,0 +1,17 @@
+name = "edge-optimize-router-testing"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "${CF_ROUTE}", zone_name = "${CF_ZONE}" }
+]
+
+[observability]
+enabled = true
+
+[vars]
+EDGE_OPTIMIZE_TARGET_HOST = "gloss.aem-screens.net"
+CF_ROUTE = "gloss.aem-screens.net/*"
+CF_ZONE = "gloss.aem-screens.net"
